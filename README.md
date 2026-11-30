@@ -1,7 +1,7 @@
 
 <h1 align="center">⚡ SaiSradha ⚡</h1>
 
-<h3 align="center">AI Builder • Full Stack Developer • Security Enthusiast • Creative Technologist</h3>
+<h3 align="center">AI Builder • Full Stack Developer • Security Enthusiast • Creative Technologist • AI Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Products;Engineering+Autonomous+AI+Agents;AI+%2B+Cybersecurity+%2B+Full+Stack;Turning+Ideas+%E2%86%92+Products+%E2%86%92+Impact" alt="Typing SVG" />
